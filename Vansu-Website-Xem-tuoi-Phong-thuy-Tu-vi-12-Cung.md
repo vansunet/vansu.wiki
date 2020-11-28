@@ -1,0 +1,4 @@
+Xem ngày tốt xấu là một trong những nét văn hóa của dân tộc phương Đông nói chung và của người dân Việt Nam nói riêng. Đây là phương pháp tồn tại từ thời xa xưa và được duy trì đến tận ngày nay. Bằng những công trình nghiên cứu chuyên sâu và thực nghiệm khách quan trong cuộc sống, con người đã tìm ra quy luật vận động của các sự vật hiện tượng, từ đó đưa ra các cách giải quyết, hành xử phù hợp với hoàn cảnh để tránh những rủi ro, bất lợi trong cuộc sống.
+#phongthủy #tửvi #lịchâm #horoscope #zodiac #astrology #tarot #calendar #vansu
+
+![](https://vansu.net/sites/default/files/cac-menh-hop-mau-gi.jpg)
