@@ -2,4 +2,4 @@ Với người Á Đông nói chung, người Việt nói riêng thì khi xây n
 
 #phongthủy #tửvi #lịchâm #horoscope #zodiac #astrology #tarot #calendar #vansu
 
-![](https://vansu.net/sites/default/files/pictures/ho%20lo%20ngoc.jfif)
+![van su](https://vansu.net/sites/default/files/pictures/614-holophongthuy1.jpeg)
