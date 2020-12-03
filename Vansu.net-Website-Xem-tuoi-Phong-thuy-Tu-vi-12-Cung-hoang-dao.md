@@ -6,7 +6,11 @@ Xem tuổi: Giúp bạn đọc tra cứu cung mệnh của mình theo năm sinh,
 12 Cung hoàng đạo: Tra cứu cung hoàng đạo thông qua ngày sinh, phân tích từng cung trên các khía cạnh tính cách, tình yêu, sự nghiệp. Đồng thời đưa ra những lời khuyên giúp bạn đọc phát huy được sở trường hạn chế sở đoản của bản thân.
 Phong thủy:Cung cấp các kiến thức về phong thủy nhà ở, vật phẩm phong thủy, xem hướng nhà, xem tuổi làm nhà, tra cứu thước lỗ ban, giúp lưu thông sinh khí, gia tăng tài vận…
 
-![van su](https://vansu.net/sites/default/files/vong-tay-da-mat-ho-tam-vang_5_-600x600.jpg)
+![van su](https://1.bp.blogspot.com/-lh9yYiMw5gA/X8iK0iwN6qI/AAAAAAAAAms/1-SGn4qfc8MLAcifqArRZQKPbvsuto5HwCLcBGAsYHQ/s320/Phong%2BThuy%2BVan%2BSu%2BVan%2BSu%2B244.jpg)
+
+![tu vi tan suu](https://1.bp.blogspot.com/-kLCyD_EH3Gg/X8iLByHLbtI/AAAAAAAAAnc/_PZltk8YOZAqWCo7dW50mRHhVGnGhqL9QCLcBGAsYHQ/s320/Phong%2BThuy%2BVan%2BSu%2BVan%2BSu%2B267.jpg)
+
+![van su](https://1.bp.blogspot.com/-txLk57jbxqU/X8iLB242XFI/AAAAAAAAAng/2crLrlMHocE2QgsvebIs2vWwvkv6PL9RQCLcBGAsYHQ/s320/Phong%2BThuy%2BVan%2BSu%2BVan%2BSu%2B266.jpg)
 
 https://vansu.net/
 
